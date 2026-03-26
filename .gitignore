@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Native builds
+ios/
+android/
+dist/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Bundle artifacts
+*.jsbundle
+
+# Logs
+logs/
+*.log
+
+# Testing
+coverage/
+
+# Cache
+.cache/
